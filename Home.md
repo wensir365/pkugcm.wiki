@@ -14,8 +14,23 @@ PKUGCM 的设计初衷来自3个基本准则：
 
 ### 1.1 第一工作组
 
-第一工作组 （Working Group 1） 是**科学导向**的工作小组。
+第一工作组 （Working Group 1） 是**科学导向**的工作小组。 目前我们按优先级推动的to-do-list：
+
++ 区域性 surface heating
+  - 12个月的逐月净增加 （如ENSO海区每年下半年的heating）
+  - 季节循环的冬夏互相抵消的增加 （如季风性大陆对大气的heating： 夏天heating大气； 冬天cooling大气）
++ 区域性 near-surface momentum friction/diffusion
++ Orography: 需同时包含上述两种效应
 
 ### 1.2 第二工作组
 
-第二工作组 （Working Group 2) 是**计算导向**的工作小组。
+第二工作组 （Working Group 2) 是**计算导向**的工作小组。 目前我们按优先级推动的to-do-list：
+
++ 更易于使用、且整合到一起的namelist
+  - 包含 WG1 中区域性 heating 和 diffusion 的公式性表达法
+  - 改进现有的NLAT和NLEV作为命令行参数的做法
++ OpenMP并行
++ CUDA并行
+  - FFT先一步用CUDA的自带C库替代
+  - 在进一步按照profiling的优先级进行CUDA并行
++ Output使用GrADS格式
