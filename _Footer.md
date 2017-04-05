@@ -1,2 +1,2 @@
-PKUGCM Core Team :earth_asia:  
+PKUGCM Core Team  
 https://github.com/wensir365/pkugcm
