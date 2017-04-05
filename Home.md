@@ -4,7 +4,7 @@
 
 ## 1. Development Framework
 
-**PKUGCM** （**P**e**k**ing **U**niversity **G**eneral **C**irculation **M**odel） 是北京大学物理学院大气与海洋科学系气候组发展的大气环流模式。该模式代码是从德国汉堡大学PUMA动力框架fork而来，我们在此基础上推进两大类改进：第一类改进是针对科学研究的，以增加基础性物理模块为主，由第一工作组（Working Group I）推进；第二类改进是针对代码优化的，以不断提高并行计算效率为主，由第二工作组（Working Group II）推进。
+**PKUGCM** （**P**e**k**ing **U**niversity **G**eneral **C**irculation **M**odel） 是北京大学物理学院大气与海洋科学系气候组发展的大气环流模式。该模式代码是从德国汉堡大学PUMA动力框架fork而来，我们在此基础上推进两大类改进：第一类改进是针对科学研究的，以增加基础性物理模块为主，由第一工作组（Working Group 1）推进；第二类改进是针对代码优化的，以不断提高并行计算效率为主，由第二工作组（Working Group 2）推进。
 
 PKUGCM 的设计初衷来自3个基本准则：
 
@@ -14,10 +14,10 @@ PKUGCM 的设计初衷来自3个基本准则：
 
 下面列出当前发展计划的要点：
 
-### 1.1 Working Group I
+### 1.1 第一工作组
 
 第一工作组（WG1）是**科学导向组**。
 
-### 1.2 Working Group II
+### 1.2 第二工作组
 
 第二工作组（WG2)是**计算导向组**。
